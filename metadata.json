@@ -1,0 +1,5 @@
+{
+  "name": "Image to UI Translator",
+  "description": "An application that analyzes an uploaded image of a UI and generates corresponding HTML with Tailwind CSS using Gemini API.",
+  "requestFramePermissions": []
+}
